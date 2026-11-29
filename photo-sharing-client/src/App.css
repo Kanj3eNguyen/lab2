@@ -1,0 +1,21 @@
+.main-topbar-buffer {
+  margin-top: 70px;
+}
+
+@media (max-width: 730px) {
+  .main-topbar-buffer {
+    margin-top: 100px;
+  }
+}
+
+.main-grid-item {
+  height: calc(100vh - 85px);
+  padding: 10px;
+  overflow-y: auto;
+}
+
+@media (max-width: 599px) {
+  .main-grid-item {
+    height: auto;
+  }
+}
